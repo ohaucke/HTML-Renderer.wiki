@@ -1,6 +1,6 @@
 ## Why SVG images are not working?
 .NET doesn't support SVG format.  
-A workaround is to convert SVG to PNG during rendering, see [Rendering SVG images](../Rendering-SVG-images).
+A workaround is to convert SVG to PNG during rendering, see [Rendering SVG images](./Rendering-SVG-images).
 
 ## WPF support?
 Yep, WPF is fully supported.
@@ -22,11 +22,11 @@ Java script is extremely hard to support so it is not on the road-map.
 HTML Renderer is not a web-browser.
 
 ## Can I generate image from HTML?
-Yep, see [Image generation](../Image-generation).
+Yep, see [Image generation](./Image-generation).
 
 ## Can I generate PDF document from HTML?
-Yep, see [PDF generation](../PDF-generation).  
-Currently powered by [PdfSharp](http://www.pdfsharp.net/?AspxAutoDetectCookieSupport=1) but it is quite easy to add more frameworks like [iTextSharp](http://sourceforge.net/projects/itextsharp/).
+Yep, see [PDF generation](./PDF-generation).  
+Currently powered by [PdfSharp](http://www.pdfsharp.net/) but it is quite easy to add more frameworks like [iTextSharp](http://sourceforge.net/projects/itextsharp/).
 
 ## Can you sign the library with strong-name?
 No, strong name is the devil ([Strong Name signing is a huge religious war](https://github.com/octokit/octokit.net/issues/405)).  

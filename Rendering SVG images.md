@@ -24,4 +24,4 @@ Image generatedImage = HtmlRender.RenderToImage(html, cssData: css, imageLoad: (
 generatedImage.Save(@"d:\html.png", ImageFormat.Png);
 ```
 ### Output
-![html.png](/images/html.png "html.png")  
+![html.png](./images/html.png "html.png")  

@@ -39,7 +39,7 @@ Image image = HtmlRender.RenderToImage(html);
     * Width will be set by the longest line without wrapping.
     * Height will be set by exact height of the HTML.
 
-![html0.png](/images/html0.png "html0.png")  
+![html0.png](./images/html0.png "html0.png")  
 
 #### Fixed size image
 ``` csharp
@@ -53,7 +53,7 @@ Image image = HtmlRender.RenderToImage(html, new Size(400, 200), Color.Linen);
 * Image heights extend beyond the actual height of the HTML.
     * If image height was smaller than actual HTML height the rendered HTML would be clipped.
 
-![html1.png](/images/html1.png "html1.png")  
+![html1.png](./images/html1.png "html1.png")  
 
 #### Min/Max size restrictions
 ``` csharp
@@ -66,7 +66,7 @@ Image image = HtmlRender.RenderToImage(html, new Size(650, 50), new Size(1400, 1
 * the resulting image width is 650px and the html uses the full width to layout.
 * Restricted max height is lower than the required height to fully render the html therefore it is clipped at the restricted height value: 106px.
 
-![html2.png](/images/html2.png "html2.png")  
+![html2.png](./images/html2.png "html2.png")  
 
 ## 2. Image background
 * Using GDI text rendering.
@@ -88,7 +88,7 @@ HtmlRender.RenderToImage(image, html, new Point(15,10));
     * Text is wrapped to fit into the restricted width.
 * If image height was smaller than actual HTML height the rendered HTML would be clipped.
 
-![html5.png](/images/html5.png "html5.png")  
+![html5.png](./images/html5.png "html5.png")  
 
 #### Explicit max size restriction
 ``` csharp
@@ -103,7 +103,7 @@ HtmlRender.RenderToImage(image, html, new Point(15, 10), new Size(550, 120));
     * Text is wrapped to fit into the restricted width.
 * HTML is clipped by the max height if cannot fit in.
 
-![html6.png](/images/html6.png "html6.png")  
+![html6.png](./images/html6.png "html6.png")  
 
 ## 3. Transparent background
 * Render HTML with transparent background.
@@ -127,7 +127,7 @@ Image image = HtmlRender.RenderToImageGdiPlus(html);
     * Width will be set by the longest line without wrapping.
     * Height will be set by exact height of the HTML.
 
-![html3.png](/images/html3.png "html3.png")  
+![html3.png](./images/html3.png "html3.png")  
 
 #### Fixed size image with AntiAliasGridFit [TextRenderingHint](http://msdn.microsoft.com/en-us/library/ssazt6bs(v=vs.110).aspx)
 ``` csharp
@@ -142,7 +142,7 @@ Image image = HtmlRender.RenderToImageGdiPlus(html, new Size(400, 200), TextRend
 *   Image heights extend beyond the actual height of the HTML.
     * If image height was smaller than actual HTML height the rendered HTML would be clipped.
 
-![html4.png](/images/html4.png "html4.png")  
+![html4.png](./images/html4.png "html4.png")  
 
 #### Min/Max size restrictions with SingleBitPerPixelGridFit [TextRenderingHint](http://msdn.microsoft.com/en-us/library/ssazt6bs(v=vs.110).aspx)
 ``` csharp
@@ -156,7 +156,7 @@ Image image = HtmlRender.RenderToImageGdiPlus(html, new Size(650, 50), new Size(
 * the resulting image width is 650px and the html uses the full width to layout.
 * Restricted max height is lower than the required height to fully render the html therefore it is clipped at the restricted height value: 106px.
 
-![html7.png](/images/html7.png "html7.png")  
+![html7.png](./images/html7.png "html7.png")  
 
 ## 4. HTML used in examples
 #### HTML snippet
@@ -182,13 +182,13 @@ Image image = HtmlRender.RenderToImageGdiPlus(html, new Size(650, 50), new Size(
 ```
 
 #### Referenced image in the HTML snippet
-![img.png](/images/img.png "img.png")  
+![img.png](./images/img.png "img.png")  
 
 #### Background Image used in [Generate image with image background](#2-image-background)
-![Background image](/images/base.png "Background image")  
+![Background image](./images/base.png "Background image")  
 
 #### Expected result (as rendered in Google Chrome):
-![Expected.png](/images/Expected.png "Expected.png")  
+![Expected.png](./images/Expected.png "Expected.png")  
 
 ## 5. GDI vs. GDI+ text rendering
 In a nutshell, GDI text rendering provides the best performance and visual quality.  
@@ -201,7 +201,7 @@ But GDI text rendering has two limitations:
 1. Direct rendering to image device results in corrupted pixels.
 2. Text rendering with transparent background results in corrupted pixels.
 
-![result.png](/images/result.png "result.png")  
+![result.png](./images/result.png "result.png")  
 
 The first issue can be addressed by [Why text appears different when drawn with GDIPlus versus GDI](https://theartofdev.com/2013/10/24/transparent-text-rendering-with-gdi/).
 * [ClearType](http://en.wikipedia.org/wiki/ClearType) on Wikipedia.
