@@ -5,7 +5,7 @@ It can be done using "ImageLoad" delegate/event that allows to intercept image l
 
 ### Example
 Generate image from HTML containing SVG image  
-Using [SVG](https://github.com/vvvv/SVG) open-source project added using [NuGet](http://www.nuget.org/packages/Svg/) package.
+Using [SVG](https://github.com/vvvv/SVG) open-source project added using [NuGet](http://www.nuget.org/packages/Svg/) package.  
 Rendering this [SVG image](http://www.tuxpaint.org/stamps/stamps/animals/insects/cartoon/monarchbutterfly.svg).
 ``` csharp
 string html = "<body><h3>Rendered <b>SVG</b> image</h3><hr/><img src='d:\\svg.svg'/></body>";
@@ -24,4 +24,4 @@ Image generatedImage = HtmlRender.RenderToImage(html, cssData: css, imageLoad: (
 generatedImage.Save(@"d:\html.png", ImageFormat.Png);
 ```
 ### Output
-[[/images/html.png|html.png]]
+![html.png](/images/html.png "html.png")  

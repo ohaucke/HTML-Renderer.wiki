@@ -1,6 +1,6 @@
 ## Why SVG images are not working?
 .NET doesn't support SVG format.  
-A workaround is to convert SVG to PNG during rendering, see [Rendering SVG images](https://htmlrenderer.codeplex.com/wikipage?title=Rendering%20SVG%20images&referringTitle=FAQ).
+A workaround is to convert SVG to PNG during rendering, see [Rendering SVG images](../Rendering-SVG-images).
 
 ## WPF support?
 Yep, WPF is fully supported.
@@ -22,10 +22,10 @@ Java script is extremely hard to support so it is not on the road-map.
 HTML Renderer is not a web-browser.
 
 ## Can I generate image from HTML?
-Yep, see [Image generation](https://htmlrenderer.codeplex.com/wikipage?title=Image%20generation&referringTitle=FAQ).
+Yep, see [Image generation](../Image-generation).
 
 ## Can I generate PDF document from HTML?
-Yep, see [PDF generation](https://htmlrenderer.codeplex.com/wikipage?title=PDF%20generation&referringTitle=FAQ).  
+Yep, see [PDF generation](../PDF-generation).  
 Currently powered by [PdfSharp](http://www.pdfsharp.net/?AspxAutoDetectCookieSupport=1) but it is quite easy to add more frameworks like [iTextSharp](http://sourceforge.net/projects/itextsharp/).
 
 ## Can you sign the library with strong-name?
