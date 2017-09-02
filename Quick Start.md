@@ -1,5 +1,5 @@
 ## Install
-Download the [latest release zip](../../releases), worth having around for the [Demo application](../Demo-application).  
+Download the [latest release zip](./../releases), worth having around for the [Demo application](./Demo-application).  
 Either reference the proper DLL's from the downloaded release zip: HtmlRenderer.dll and one of: HtmlRenderer.WinForms.dll, HtmlRenderer.WPF.dll, HtmlRenderer.PdfSharp.dll. Note: add the targeted framework dlls you are targeting in your project, for PdfSharp you will also need to download [PdfSharp dll](https://sourceforge.net/projects/pdfsharp/). Or, simply install the proper NuGet package using Visual Studio or command line:
 
 * HTML WinForms ([HtmlRenderer.WinForms](https://www.nuget.org/packages/HtmlRenderer.WinForms))
@@ -39,7 +39,7 @@ In window (Window1) XAML add the following:
 ```
 
 ## Generate Image
-Add the following snippet in your main method: (for more advance usage see [Image generation](../Image-generation))
+Add the following snippet in your main method: (for more advance usage see [Image generation](./Image-generation))
 ``` csharp
 class Program
 {
@@ -52,7 +52,7 @@ class Program
 ```
 
 ## Generate PDF
-Add the following snippet in your main method: (for more advance usage see [PDF generation](../PDF-generation))
+Add the following snippet in your main method: (for more advance usage see [PDF generation](./PDF-generation))
 ``` csharp
 class Program
 {
